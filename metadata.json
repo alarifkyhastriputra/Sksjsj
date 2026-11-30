@@ -1,0 +1,6 @@
+{
+  "name": "Surat Ulang Tahun — Putri Tri Khotijah",
+  "description": "Amplop surat dan kartu ucapan ulang tahun interaktif bernuansa editorial klasik untuk Putri Tri Khotijah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
